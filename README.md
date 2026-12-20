@@ -162,9 +162,7 @@ More answers: **[esignreborn.com/faq](https://esignreborn.com/faq/)**
 
 ---
 
-## 📜 License & credits
 
-ESign Reborn is free software, licensed under the **[GNU Affero General Public License v3.0](LICENSE)**. Anyone who receives the app can ask for its source code under the same license.
 
 ESign Reborn is derived from **[SideStore](https://github.com/SideStore/SideStore)**, which is a fork of **[AltStore](https://github.com/rileytestut/AltStore)** by Riley Testut (both AGPL-3.0). It also uses SideSign, minimuxer, em_proxy, ZIPFoundation, Nuke and other open-source components. The full list is in the app under **Settings › Licenses**.
 
