@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/EsigniOS/Reborn/releases/latest"><img src="https://img.shields.io/github/v/release/EsigniOS/Reborn?label=latest&color=1C7CF0" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/iOS-15.0%2B-black?logo=apple" alt="iOS 15+">
-  <img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="License: AGPL-3.0">
+  
   <a href="https://t.me/P12Certificate"><img src="https://img.shields.io/badge/Telegram-channel-26A5E4?logo=telegram" alt="Telegram"></a>
   <a href="https://x.com/EsignPatch"><img src="https://img.shields.io/badge/X-@EsignPatch-black?logo=x" alt="X"></a>
 </p>
