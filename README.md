@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">ESign Reborn</h1>
+<h1 align="center">ESign iOS Reborn New</h1>
 
 <p align="center">
   <b>The on-device IPA signer for iPhone and iPad.</b><br>
@@ -37,6 +37,17 @@
 - Works with explicit and wildcard profiles, Ad Hoc and Development.
 - Batch sign, Re-sign All, per-app presets, and a "Remove mobileprovision" option that keeps the signature valid.
 - Signing happens **on your device**. Your certificate never leaves your iPhone.
+
+### New in 7.2
+- Sign and Install: File List › an IPA › Sign and Install signs and installs without adding the app to Apps › Unsigned.
+- Will this work?: a card on the sign page that checks the certificate, this iPhone, encryption, the iOS version and the profile before you sign.
+- Delete every copy of an app at once (IPA, unsigned and signed copies), with check boxes.
+- Settings › Storage Space › Clean Up: free space from expired, old and duplicate copies in one tap.
+- Sign page › Properties: Document Browser, File Sharing, ProMotion, Game Mode and Live Activities together.
+- Settings › Picker Start Folder: choose the folder Import › From Files opens in, such as Downloads.
+- Sign Default Config › Keep older signed copies.
+- Tools › IPA Diff: compare two apps. Class Dump › Explain This Class with ESign Reborn AI.
+
 
 ### 🧬 Dyld Studio *(new in 7.1)*
 One place for tweaks and libraries:
